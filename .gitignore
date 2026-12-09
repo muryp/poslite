@@ -1,0 +1,7 @@
+*.db
+*.db-wal
+*.db-shm
+node_modules/
+web/dist/assets/
+/pos-lite
+/pos-lite.exe
